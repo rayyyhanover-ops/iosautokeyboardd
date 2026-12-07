@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</key>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</key>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</key>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</key>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</key>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</key>
+	<key>CFBundleVersion</key>
+	<string>1</key>
+</dict>
+</plist>
