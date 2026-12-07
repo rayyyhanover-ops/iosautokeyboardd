@@ -1,0 +1,9 @@
+AutoKeyboard/
+├── AutoKeyboard/
+│   ├── Info.plist
+│   └── KeyboardViewController.swift
+├── AutoKeyboardExtension/
+│   ├── Info.plist
+│   └── Base.lproj/
+│       └── MainInterface.storyboard (Optional, but we'll use code for simplicity)
+└── README.md
